@@ -65,6 +65,10 @@ Core stack used by the notebook:
 
 For exact install behavior (including Kaggle-specific compatibility handling), run the setup cells in the notebook in order.
 
+## Privacy and research limits
+
+This is a face-recognition research prototype, not a validated attendance or identity decision system. Use only synthetic or explicitly consented test data. Do not use it for consequential decisions, track people without consent, or publish identity images, embeddings, attendance records or annotated recordings. Review local storage, retention and access controls before real deployment.
+
 ## Quick Start
 
 1. Open `att-vit-pe.ipynb`.
